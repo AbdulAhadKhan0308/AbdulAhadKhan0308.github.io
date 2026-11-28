@@ -1,13 +1,13 @@
 import { track, type ContactSource } from "../analytics";
 import { site } from "../data";
 import { ArrowUpRightIcon, MailIcon, MapPinIcon } from "./icons";
-import { Monogram } from "./Monogram";
+import { ProfilePicture } from "./ProfilePicture";
 import { external, primaryButton, secondaryButton } from "./styles";
 
 export function Hero({ onContact }: { onContact: (source: ContactSource) => void }) {
   return (
     <section className="mx-auto max-w-5xl px-6 pb-16 pt-16 sm:pb-24 sm:pt-24">
-      <Monogram size="lg" />
+      <ProfilePicture size="lg" />
       <h1 className="mt-8 text-4xl font-semibold tracking-tight text-zinc-900 sm:text-6xl">
         {site.name}
       </h1>

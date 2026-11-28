@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import type { ContactSource } from "../analytics";
 import { site } from "../data";
 import { CloseIcon, MenuIcon } from "./icons";
-import { Monogram } from "./Monogram";
+import { ProfilePicture } from "./ProfilePicture";
 import { focusRing, primaryButton } from "./styles";
 
 const navItems = [
@@ -35,7 +35,7 @@ export function Header({ onContact }: { onContact: (source: ContactSource) => vo
           href="#top"
           className={`-m-1 flex items-center gap-2.5 rounded-lg p-1 font-semibold tracking-tight text-zinc-900 ${focusRing}`}
         >
-          <Monogram size="sm" />
+          <ProfilePicture size="sm" />
           {site.name}
         </a>
 
